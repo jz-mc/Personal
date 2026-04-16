@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Far-Easia - Explore the East</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="logo">Far-Easia</div>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#countries">Destinations</a>
+                <button class="nav-signin" id="open-modal-btn">Sign In to Unlock All</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <img src="images/japan.jpg" alt="Kyoto, Japan at sunset" class="hero-img">
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+            <p class="hero-sub">Your guide to Asia</p>
+            <h1>Discover Five<br>Remarkable Destinations</h1>
+            <p class="hero-desc">From ancient temples to tropical islands, Asia has it all. Three destinations are free to explore. Sign in to unlock the rest.</p>
+            <a href="#countries" class="hero-btn">Start Exploring</a>
+        </div>
+    </section>
+
+    <section class="intro" id="countries">
+        <h2>Top Destinations</h2>
+        <p>Browse our curated travel guides below. Japan, Philippines, and Indonesia are available for free. Sign in to unlock South Korea and China.</p>
+    </section>
+
+    <main class="country-grid">
+
+        <div class="card">
+            <div class="card-img-wrap">
+                <img src="images/japan.jpg" alt="Japan" class="card-img">
+            </div>
+            <div class="card-body">
+                <span class="card-tag">East Asia</span>
+                <h3>Japan</h3>
+                <p class="card-teaser">A land where tradition and modernity exist side by side, Japan offers visitors ancient temples, vibrant cities, and world-class cuisine.</p>
+                <div class="card-guide">
+                    <h4>Travel Guide</h4>
+                    <p>Japan is best visited in spring (March to May) for cherry blossom season, or autumn (October to November) for vivid foliage. Kyoto is the cultural heart of the country, home to hundreds of shrines and traditional tea houses. Tokyo offers a fast-paced contrast with its neon skylines, street fashion, and incredible food scene.</p>
+                    <p>Getting around is easy thanks to the Shinkansen bullet train network. Grab a Japan Rail Pass before you arrive for unlimited travel between cities. Accommodation ranges from budget hostels to traditional ryokans where you sleep on futons and soak in communal hot spring baths.</p>
+                    <ul>
+                        <li>Best time to visit: March to May, October to November</li>
+                        <li>Currency: Japanese Yen (JPY)</li>
+                        <li>Must-see: Kyoto, Tokyo, Hiroshima, Nara</li>
+                        <li>Top food: Ramen, sushi, takoyaki, matcha desserts</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img-wrap">
+                <img src="images/philippines.jpg" alt="Philippines" class="card-img">
+            </div>
+            <div class="card-body">
+                <span class="card-tag">Southeast Asia</span>
+                <h3>Philippines</h3>
+                <p class="card-teaser">An archipelago of over 7,000 islands, the Philippines is a paradise of crystal-clear water, white sand beaches, and warm, welcoming people.</p>
+                <div class="card-guide">
+                    <h4>Travel Guide</h4>
+                    <p>The Philippines is best explored between November and May when the weather is dry and skies are clear. El Nido in Palawan is widely considered one of the most beautiful destinations in the world, with dramatic limestone cliffs rising from turquoise lagoons. Island-hopping tours depart daily and take you to hidden beaches and snorkelling spots.</p>
+                    <p>Boracay is popular for its white beach and nightlife, while Siargao is the surf capital of the country. The capital Manila is chaotic but has a vibrant food and culture scene worth a day or two.</p>
+                    <ul>
+                        <li>Best time to visit: November to May</li>
+                        <li>Currency: Philippine Peso (PHP)</li>
+                        <li>Must-see: El Nido, Boracay, Siargao, Intramuros</li>
+                        <li>Top food: Adobo, sinigang, lechon, halo-halo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img-wrap">
+                <img src="images/indonesia.jpg" alt="Indonesia" class="card-img">
+            </div>
+            <div class="card-body">
+                <span class="card-tag">Southeast Asia</span>
+                <h3>Indonesia</h3>
+                <p class="card-teaser">The world's largest archipelago, Indonesia is home to ancient Hindu temples, lush rice terraces, active volcanoes, and the spiritual calm of Bali.</p>
+                <div class="card-guide">
+                    <h4>Travel Guide</h4>
+                    <p>Bali is the most visited island and for good reason. Ubud offers rice terrace walks, yoga retreats, and the iconic Pura Ulun Danu Bratan temple on the lake. Seminyak and Canggu are known for surf, sunsets, and a buzzing cafe scene. Visit between April and October during the dry season for the best experience.</p>
+                    <p>Beyond Bali, Lombok is quieter and home to the magnificent Rinjani volcano. The Gili Islands off Lombok are perfect for snorkelling and diving. Java contains Borobudur, one of the world's greatest Buddhist monuments.</p>
+                    <ul>
+                        <li>Best time to visit: April to October</li>
+                        <li>Currency: Indonesian Rupiah (IDR)</li>
+                        <li>Must-see: Ubud, Borobudur, Gili Islands, Lombok</li>
+                        <li>Top food: Nasi goreng, satay, rendang, gado-gado</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card card-locked" id="card-china">
+            <div class="card-img-wrap">
+                <img src="images/china.jpg" alt="China" class="card-img blurred">
+            </div>
+            <div class="lock-overlay">
+                <div class="lock-icon">&#128274;</div>
+                <p>Sign in to unlock China's travel guide</p>
+                <button class="unlock-btn" id="open-modal-btn-2">Sign In</button>
+            </div>
+            <div class="card-body">
+                <span class="card-tag">East Asia</span>
+                <h3>China</h3>
+                <p class="card-teaser">Home to one of the world's oldest civilisations, China offers the Great Wall, the Forbidden City, giant pandas, and a cuisine that varies dramatically from region to region.</p>
+                <div class="card-guide hidden-guide">
+                    <h4>Travel Guide</h4>
+                    <p>China is an enormous country best explored in sections. Beijing is the gateway for first-time visitors and home to the Great Wall, Tiananmen Square, and the Forbidden City. Spring (April to May) and autumn (September to October) offer the best weather for sightseeing. Avoid Golden Week holidays in October when crowds are at their peak.</p>
+                    <p>Shanghai is China's most cosmopolitan city, blending ultra-modern skyscrapers with colonial-era architecture along the Bund. For something more traditional, Guilin and Zhangjiajie offer stunning karst mountain landscapes that inspired the floating mountains in Avatar.</p>
+                    <ul>
+                        <li>Best time to visit: April to May, September to October</li>
+                        <li>Currency: Chinese Yuan (CNY)</li>
+                        <li>Must-see: Great Wall, Forbidden City, Shanghai Bund, Guilin</li>
+                        <li>Top food: Peking duck, dim sum, hotpot, dumplings</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card card-locked" id="card-korea">
+            <div class="card-img-wrap">
+                <img src="images/korea.jpg" alt="South Korea" class="card-img blurred">
+            </div>
+            <div class="lock-overlay">
+                <div class="lock-icon">&#128274;</div>
+                <p>Sign in to unlock South Korea's travel guide</p>
+                <button class="unlock-btn" id="open-modal-btn-3">Sign In</button>
+            </div>
+            <div class="card-body">
+                <span class="card-tag">East Asia</span>
+                <h3>South Korea</h3>
+                <p class="card-teaser">A dynamic mix of ancient palaces and cutting-edge pop culture, South Korea has become one of Asia's most exciting destinations for food, fashion, and nightlife.</p>
+                <div class="card-guide hidden-guide">
+                    <h4>Travel Guide</h4>
+                    <p>Seoul is the beating heart of South Korea and one of Asia's most exciting cities. Gyeongbokgung Palace and Bukchon Hanok Village offer glimpses of traditional Korea, while Hongdae, Itaewon, and Gangnam represent its modern, youth-driven energy. The city is famous for its incredible street food and high-end restaurants.</p>
+                    <p>Outside Seoul, Jeju Island is a popular domestic escape with volcanic landscapes, beaches, and waterfalls. Busan in the south is known for its seafood markets, colourful Gamcheon Culture Village, and relaxed coastal atmosphere. Visit in spring for cherry blossoms or autumn for the colourful foliage season.</p>
+                    <ul>
+                        <li>Best time to visit: March to May, September to November</li>
+                        <li>Currency: South Korean Won (KRW)</li>
+                        <li>Must-see: Seoul, Jeju Island, Busan, Gyeongju</li>
+                        <li>Top food: Korean BBQ, bibimbap, tteokbokki, Korean fried chicken</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <p class="footer-logo">Far-Easia</p>
+            <p>Web Development Project</p>
+        </div>
+    </footer>
+
+    <div id="login-modal" class="modal-overlay hidden">
+        <div class="modal-box">
+            <button class="modal-close" id="close-modal-btn">&times;</button>
+            <h2>Sign In</h2>
+            <p>Enter your email address to unlock the full guide for South Korea and China.</p>
+            <div id="modal-error" class="modal-error hidden"></div>
+            <div id="modal-success" class="modal-success hidden"></div>
+            <input type="email" id="email-input" placeholder="your@email.com">
+            <button id="submit-login" class="submit-btn">Unlock Full Access</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

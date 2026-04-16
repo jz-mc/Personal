@@ -1,0 +1,12 @@
+{
+  "name": "asia-travel-guide",
+  "version": "1.0.0",
+  "description": "A responsive multi-device travel guide for Asia",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
